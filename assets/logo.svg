@@ -1,9 +1,0 @@
-<svg width="140" height="44" viewBox="0 0 140 44" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="logoTitle">
-  <title id="logoTitle">BUDDY BOO</title>
-  <rect width="140" height="44" rx="10" fill="#1A0F2E"/>
-  <circle cx="22" cy="22" r="12" fill="#D4FF3D"/>
-  <path d="M22 14c-3 3-3 7 0 10 3-3 3-7 0-10z" fill="#1A0F2E"/>
-  <path d="M14 22c3-3 7-3 10 0-3 3-7 3-10 0z" fill="#1A0F2E"/>
-  <text x="40" y="20" font-family="'Space Grotesk', Arial, sans-serif" font-weight="700" font-size="13" fill="#FFFFFF" letter-spacing="0.5">BUDDY</text>
-  <text x="40" y="34" font-family="'Space Grotesk', Arial, sans-serif" font-weight="700" font-size="13" fill="#D4FF3D" letter-spacing="0.5">BOO</text>
-</svg>

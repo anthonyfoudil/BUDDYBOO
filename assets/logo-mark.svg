@@ -1,0 +1,28 @@
+<svg width="320" height="230" viewBox="0 0 400 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="logoMarkTitle">
+  <title id="logoMarkTitle">BUDDY BOO</title>
+  <defs>
+    <linearGradient id="wordGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff6fc0"/>
+      <stop offset="0.45" stop-color="#e8b98a"/>
+      <stop offset="1" stop-color="#d4ff3d"/>
+    </linearGradient>
+  </defs>
+
+  <!-- drop shadow burst -->
+  <path transform="translate(10,14)" d="M 200.0,24.0 L 228.7,66.3 L 278.8,41.9 L 280.9,84.2 L 338.4,81.2 L 313.5,119.0 L 370.4,135.1 L 317.3,160.3 L 366.1,195.4 L 294.6,197.0 L 320.5,247.9 L 252.9,222.6 L 243.3,276.4 L 200.0,233.4 L 158.0,272.8 L 144.5,226.1 L 87.2,241.7 L 99.6,199.9 L 42.9,192.9 L 79.3,160.6 L 30.2,135.2 L 89.1,119.7 L 54.3,77.6 L 123.6,87.9 L 115.7,34.3 L 172.8,70.4 Z" fill="#1a0f2e"/>
+
+  <!-- pink outer burst -->
+  <path d="M 200.0,24.0 L 228.7,66.3 L 278.8,41.9 L 280.9,84.2 L 338.4,81.2 L 313.5,119.0 L 370.4,135.1 L 317.3,160.3 L 366.1,195.4 L 294.6,197.0 L 320.5,247.9 L 252.9,222.6 L 243.3,276.4 L 200.0,233.4 L 158.0,272.8 L 144.5,226.1 L 87.2,241.7 L 99.6,199.9 L 42.9,192.9 L 79.3,160.6 L 30.2,135.2 L 89.1,119.7 L 54.3,77.6 L 123.6,87.9 L 115.7,34.3 L 172.8,70.4 Z" fill="#ff3d9a"/>
+
+  <!-- purple inner burst (inset) -->
+  <path transform="translate(200,145) scale(0.86) translate(-200,-145)" d="M 200.0,24.0 L 228.7,66.3 L 278.8,41.9 L 280.9,84.2 L 338.4,81.2 L 313.5,119.0 L 370.4,135.1 L 317.3,160.3 L 366.1,195.4 L 294.6,197.0 L 320.5,247.9 L 252.9,222.6 L 243.3,276.4 L 200.0,233.4 L 158.0,272.8 L 144.5,226.1 L 87.2,241.7 L 99.6,199.9 L 42.9,192.9 L 79.3,160.6 L 30.2,135.2 L 89.1,119.7 L 54.3,77.6 L 123.6,87.9 L 115.7,34.3 L 172.8,70.4 Z" fill="#3b2361"/>
+
+  <!-- wordmark -->
+  <g font-family="'Anton', 'Space Grotesk', sans-serif" text-anchor="middle" letter-spacing="1">
+    <text x="200" y="128" font-size="56" fill="none" stroke="#1a0f2e" stroke-width="14" stroke-linejoin="round" transform="rotate(-4 200 110)">BUDDY</text>
+    <text x="200" y="128" font-size="56" fill="url(#wordGradient)" transform="rotate(-4 200 110)">BUDDY</text>
+
+    <text x="200" y="205" font-size="62" fill="none" stroke="#1a0f2e" stroke-width="15" stroke-linejoin="round">BOO</text>
+    <text x="200" y="205" font-size="62" fill="#d4ff3d">BOO</text>
+  </g>
+</svg>
